@@ -6,142 +6,278 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Rajarshi Bhattacharjee</title>
-    <meta name="description" content="Rajarshi Bhattacharjee - PhD student in Theoretical Computer Science at UMass Amherst">
+    <meta name="description"
+        content="Rajarshi Bhattacharjee - postdoctoral researcher at the University of Michigan working on randomized algorithms and numerical linear algebra">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="main.css">
 </head>
 
 <body>
-    <div class="container">
+    <nav>
+        <div class="nav-inner">
+            <a class="nav-name" href="#top">Rajarshi Bhattacharjee</a>
+            <div class="nav-links">
+                <a href="#research">Research</a>
+                <a href="#publications">Publications</a>
+                <a href="files/CV_Raj.pdf">CV</a>
+            </div>
+        </div>
+    </nav>
 
-        <nav>
-            <a href="#about">Home</a>
-            <a href="#research">Research</a>
-            <a href="#publications">Publications</a>
-            <a href="files/CV_Raj.pdf">CV</a>
-        </nav>
+    <div class="container" id="top">
 
-        <header id="about">
-            <img src="images/headshot.jpeg" alt="Rajarshi Bhattacharjee">
+        <header>
+            <img src="images/profile.jpg" alt="Rajarshi Bhattacharjee">
             <div class="header-info">
                 <h1>Rajarshi Bhattacharjee</h1>
-                <p>PhD Student<br>
-                    <a href="https://www.cics.umass.edu/">Manning College of Information and Computer Sciences</a><br>
-                    University of Massachusetts Amherst
+                <p class="role">Postdoctoral Researcher</p>
+                <p class="affiliation">
+                    <a href="https://cse.engin.umich.edu/">Computer Science and Engineering</a><br>
+                    University of Michigan
                 </p>
                 <p class="contact-links">
-                    <span>Email: rbhattacharj AT umass.edu</span><br>
-                    <a href="https://scholar.google.co.in/citations?hl=en&user=vn2qvWYAAAAJ&view_op=list_works">Google Scholar</a> &middot;
-                    <a href="files/CV_Raj.pdf">CV</a>
+                    <span class="email">rbhattacharj<span class="at"> [at] </span>umass.edu</span>
+                    <a href="https://scholar.google.co.in/citations?hl=en&user=vn2qvWYAAAAJ&view_op=list_works">Google
+                        Scholar</a>
                 </p>
             </div>
         </header>
 
         <main>
             <section id="bio">
-                <p>I am a fifth year PhD student in the <a href="https://www.cics.umass.edu/">Manning College of Information and Computer Sciences</a> at University of Massachusetts Amherst.</p>
-                <p>I'm a student in the <a href="http://groups.cs.umass.edu/theory/">Theoretical Computer Science group</a>. I'm advised by <a href="https://people.cs.umass.edu/~cmusco/">Prof. Cameron Musco</a>.</p>
-                <p>I have a masters' degree in Computer Science from <a href="https://www.isical.ac.in/">Indian Statistical Institute</a> and a bachelors degree in mechanical engineering from <a href="http://www.jaduniv.edu.in/">Jadavpur University</a>, India.</p>
+                <p>I am a postdoctoral researcher at the <a href="https://umich.edu/">University of Michigan</a>,
+                    hosted by <a href="https://web.eecs.umich.edu/~derezin/">Michał Dereziński</a> and
+                    <a href="https://bansal.engin.umich.edu/">Nikhil Bansal</a>. I received my PhD in Computer
+                    Science from the <a href="http://groups.cs.umass.edu/theory/">University of Massachusetts
+                        Amherst</a> in 2026, advised by <a href="https://people.cs.umass.edu/~cmusco/">Cameron
+                        Musco</a>.
+                </p>
             </section>
 
             <section id="research">
-                <h2>Research Interests</h2>
+                <h2>Research</h2>
                 <p>
-                    I am broadly interested in randomized algorithms and machine learning. Specifically, I work on designing efficient (with <i>sublinear</i> time/space/regret) algorithms in the following domains:
+                    My research lies at the intersection of randomized algorithms, numerical linear algebra,
+                    optimization, and machine learning. In my PhD, I developed efficient algorithms with
+                    provable guarantees for fundamental linear algebraic tasks, including eigenvalue and
+                    eigenvector approximation, spectral density estimation, and matrix sparsification.
+                    A central theme of this work is designing algorithms that run in <i>sublinear</i> time &mdash;
+                    extracting accurate information about a matrix while reading only a small
+                    fraction of its entries. I have also worked on online algorithms for caching and fair resource allocation.
+                 
+                 </p>
+
+                <p>   
+                    More recently, I have been exploring various problems around large language models (LLMs), 
+                    including problems in alignment and interpretability.
                 </p>
-                <ul>
-                    <li><b>Randomized Algorithms for linear algebraic tasks</b> like spectrum estimation.</li>
-                    <li><b>Online learning</b>, specifically, <i>online caching</i> and <i>resource allocation</i> problems.</li>
-                    <li><b>Algorithmic fairness</b> and <b>differential privacy</b> preserving algorithms.</li>
+                <ul class="tags">
+                    <li>Randomized algorithms</li>
+                    <li>Numerical linear algebra</li>
+                    <li>Sublinear algorithms</li>
+                    <li>Optimization</li>
+                    <li>Online learning</li>
                 </ul>
-                <p>
-                    Recently, some of the problems I've been working on include algorithms which estimate the spectrum of matrix with a small number of matrix vector multiplications and online algorithms for fair resource allocation. I'm also working on algorithms for <i>fast tensor vector products</i> with applications to fast and memory efficient computation of the <i>attention layer of transformers</i> using techniques from randomized linear algebra as a part of my internship at Adobe Research.
-                </p>
             </section>
 
             <section id="publications">
                 <h2>Publications</h2>
-                <p>Some selected publications and preprints are given below.</p>
-                <ul class="pub-list">
+                <p class="section-note">Selected publications and preprints.</p>
+                <ol class="pub-list">
                     <li>
-                        <b>Online Caching in Tree Networks: Algorithms, Regret, and Complexity.</b><br>
-                        Ativ Joshi, Rajarshi Bhattacharjee, Rajat De, Abhishek Sinha, Cameron Musco, Mohammad Hajiesmaili.<br>
-                        Learning for Dynamics and Control <b>(L4DC) 2026</b><br>
+                        <div class="pub-title">Safe RLHF Beyond Expectation: Stochastic Dominance for Universal
+                            Spectral Risk Control</div>
+                        <div class="pub-authors">Yaswanth Chittepu, Ativ Joshi, <span class="me">Rajarshi
+                                Bhattacharjee</span>, Scott Niekum</div>
+                        <div class="pub-meta">
+                            <span class="venue preprint">Preprint</span>
+                            <span class="venue-full">Under submission</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2603.10938">arXiv</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>Improved Spectral Density Estimation via Explicit and Implicit Deflation.</b><br>
-                        Rajarshi Bhattacharjee, Rajesh Jayaram, Cameron Musco, Christopher Musco, Archan Ray.<br>
-                        ACM-SIAM Symposium on Discrete Algorithms <b>(SODA) 2025</b><br>
-                        [<a href="https://arxiv.org/pdf/2410.21690.pdf">arXiv</a>]
+                        <div class="pub-title">Fast Length-Squared Sampling for Positive-Semidefinite Matrices</div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Ethan N. Epperly,
+                            Cameron Musco, Aaron Tian</div>
+                        <div class="pub-meta">
+                            <span class="venue">SOSA 2027</span>
+                            <span class="venue-full">SIAM Symposium on Simplicity in Algorithms</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2608.12503">arXiv</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>Universal Matrix Sparsifiers and Fast Deterministic Algorithms for Linear Algebra.</b><br>
-                        Rajarshi Bhattacharjee, Gregory Dexter, Cameron Musco, Archan Ray, Sushant Sachdeva, David P. Woodruff.<br>
-                        Innovations in Theoretical Computer Science <b>(ITCS) 2024</b><br>
-                        [<a href="https://arxiv.org/pdf/2305.05826.pdf">arXiv</a>]
+                        <div class="pub-title">Sublinear Time Eigenvector Approximation via Column Sampling</div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Cameron Musco,
+                            Dominic Rutkowski</div>
+                        <div class="pub-meta">
+                            <span class="venue">SODA 2027</span>
+                            <span class="venue-full">ACM-SIAM Symposium on Discrete Algorithms</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2608.00840">arXiv</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>No-regret Algorithms for Fair Resource Allocation.</b><br>
-                        Abhishek Sinha, Ativ Joshi, Rajarshi Bhattacharjee, Cameron Musco, Mohammad Hajiesmaili.<br>
-                        Conference on Neural Information Processing Systems <b>(NeurIPS) 2023</b><br>
-                        [<a href="https://arxiv.org/pdf/2303.06396.pdf">arXiv</a>]
+                        <div class="pub-title">Online Caching in Tree Networks: Algorithms, Regret, and Complexity
+                        </div>
+                        <div class="pub-authors">Ativ Joshi, <span class="me">Rajarshi Bhattacharjee</span>, Rajat De,
+                            Abhishek Sinha, Cameron Musco, Mohammad Hajiesmaili</div>
+                        <div class="pub-meta">
+                            <span class="venue">L4DC 2026</span>
+                            <span class="venue-full">Learning for Dynamics and Control</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://proceedings.mlr.press/v331/joshi26a.html">Proceedings</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>Sublinear Time Eigenvalue Approximation via Random Sampling.</b><br>
-                        Rajarshi Bhattacharjee, Gregory Dexter, Petros Drineas, Cameron Musco and Archan Ray.<br>
-                        International Colloquium on Automata, Languages, and Programming <b>(ICALP) 2023</b><br>
-                        Extended version in <b>Algorithmica</b><br>
-                        [<a href="https://arxiv.org/pdf/2109.07647.pdf">arXiv</a>]
+                        <div class="pub-title">Improved Spectral Density Estimation via Explicit and Implicit
+                            Deflation</div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Rajesh Jayaram,
+                            Cameron Musco, Christopher Musco, Archan Ray</div>
+                        <div class="pub-meta">
+                            <span class="venue">SODA 2025</span>
+                            <span class="venue-full">ACM-SIAM Symposium on Discrete Algorithms</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2410.21690.pdf">arXiv</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>Fundamental Limits on the Regret of Online Network-Caching.</b><br>
-                        Rajarshi Bhattacharjee, Subhankar Banerjee and Abhishek Sinha.<br>
-                        <b>ACM SIGMETRICS 2020</b><br>
-                        Also published in Proceedings of the ACM on the Measurement and Analysis of Computing Systems <b>(POMACS)</b><br>
-                        [<a href="https://dl.acm.org/doi/pdf/10.1145/3392143?casa_token=Pf9o8f3KvqwAAAAA:HAhLVktVarB4WlEatTlREQfIXyI9koL952G-4VHXYGNn-qzeEpb5J8EQGJstGWL__TX924eEfpQ">PDF</a>,
-                        <a href="https://dl.acm.org/doi/abs/10.1145/3392143">proceedings</a>]
+                        <div class="pub-title">Universal Matrix Sparsifiers and Fast Deterministic Algorithms for
+                            Linear Algebra</div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Gregory Dexter,
+                            Cameron Musco, Archan Ray, Sushant Sachdeva, David P. Woodruff</div>
+                        <div class="pub-meta">
+                            <span class="venue">ITCS 2024</span>
+                            <span class="venue-full">Innovations in Theoretical Computer Science</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2305.05826.pdf">arXiv</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>Optimizing the Age-of-Information for Mobile Users in Adversarial and Stochastic Environments.</b><br>
-                        Rajarshi Bhattacharjee, Subhankar Banerjee and Abhishek Sinha.<br>
-                        <b>IEEE Transactions on Information Theory</b><br>
-                        [<a href="https://arxiv.org/pdf/2011.05563.pdf">arXiv</a>]
+                        <div class="pub-title">No-regret Algorithms for Fair Resource Allocation</div>
+                        <div class="pub-authors">Abhishek Sinha, Ativ Joshi, <span class="me">Rajarshi
+                                Bhattacharjee</span>, Cameron Musco, Mohammad Hajiesmaili</div>
+                        <div class="pub-meta">
+                            <span class="venue">NeurIPS 2023</span>
+                            <span class="venue-full">Conference on Neural Information Processing Systems</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2303.06396.pdf">arXiv</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>Fundamental limits of age-of-information in stationary and non-stationary environments.</b><br>
-                        Subhankar Banerjee, Rajarshi Bhattacharjee and Abhishek Sinha.<br>
-                        2020 IEEE International Symposium on Information Theory <b>(ISIT) 2020</b><br>
-                        [<a href="https://arxiv.org/pdf/2001.05471.pdf">arXiv</a>,
-                        <a href="https://ieeexplore.ieee.org/document/9174054">proceedings</a>]
+                        <div class="pub-title">Sublinear Time Eigenvalue Approximation via Random Sampling</div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Gregory Dexter,
+                            Petros Drineas, Cameron Musco, Archan Ray</div>
+                        <div class="pub-meta">
+                            <span class="venue">ICALP 2023</span>
+                            <span class="venue-full">International Colloquium on Automata, Languages, and
+                                Programming</span>
+                        </div>
+                        <div class="pub-note">Extended version in <i>Algorithmica</i></div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2109.07647.pdf">arXiv</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>Competitive algorithms for minimizing the maximum age-of-information.</b><br>
-                        Rajarshi Bhattacharjee and Abhishek Sinha.<br>
-                        Workshop on MAthematical performance Modeling and Analysis (MAMA) at <b>ACM SIGMETRICS 2020</b><br>
-                        [<a href="https://home.iitm.ac.in/abhishek.sinha/MAMA2020Sinha.pdf">PDF</a>,
-                        <a href="https://dl.acm.org/doi/abs/10.1145/3439602.3439606">proceedings</a>]
+                        <div class="pub-title">Fundamental Limits on the Regret of Online Network-Caching</div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Subhankar Banerjee,
+                            Abhishek Sinha</div>
+                        <div class="pub-meta">
+                            <span class="venue">SIGMETRICS 2020</span>
+                            <span class="venue-full">ACM SIGMETRICS</span>
+                        </div>
+                        <div class="pub-note">Also in Proceedings of the ACM on the Measurement and Analysis of
+                            Computing Systems (<i>POMACS</i>)</div>
+                        <div class="pub-links">
+                            <a
+                                href="https://dl.acm.org/doi/pdf/10.1145/3392143?casa_token=Pf9o8f3KvqwAAAAA:HAhLVktVarB4WlEatTlREQfIXyI9koL952G-4VHXYGNn-qzeEpb5J8EQGJstGWL__TX924eEfpQ">PDF</a>
+                            <a href="https://dl.acm.org/doi/abs/10.1145/3392143">Proceedings</a>
+                        </div>
                     </li>
 
                     <li>
-                        <b>Online Algorithms for Multiclass Classification Using Partial Labels.</b><br>
-                        Rajarshi Bhattacharjee and Naresh Manwani.<br>
-                        Proceedings of the Pacific-Asia Conference on Knowledge Discovery and Data Mining 2020 <b>(PAKDD 2020)</b><br>
-                        [<a href="https://arxiv.org/pdf/1912.11367.pdf">arXiv</a>,
-                        <a href="https://doi.org/10.1007/978-3-030-47426-3_20">proceedings</a>]
+                        <div class="pub-title">Optimizing the Age-of-Information for Mobile Users in Adversarial and
+                            Stochastic Environments</div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Subhankar Banerjee,
+                            Abhishek Sinha</div>
+                        <div class="pub-meta">
+                            <span class="venue">IEEE Trans. Inf. Theory</span>
+                            <span class="venue-full">IEEE Transactions on Information Theory</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2011.05563.pdf">arXiv</a>
+                        </div>
                     </li>
-                </ul>
+
+                    <li>
+                        <div class="pub-title">Fundamental Limits of Age-of-Information in Stationary and
+                            Non-stationary Environments</div>
+                        <div class="pub-authors">Subhankar Banerjee, <span class="me">Rajarshi Bhattacharjee</span>,
+                            Abhishek Sinha</div>
+                        <div class="pub-meta">
+                            <span class="venue">ISIT 2020</span>
+                            <span class="venue-full">IEEE International Symposium on Information Theory</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2001.05471.pdf">arXiv</a>
+                            <a href="https://ieeexplore.ieee.org/document/9174054">Proceedings</a>
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="pub-title">Competitive Algorithms for Minimizing the Maximum Age-of-Information
+                        </div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Abhishek Sinha</div>
+                        <div class="pub-meta">
+                            <span class="venue">MAMA 2020</span>
+                            <span class="venue-full">Workshop on Mathematical Performance Modeling and Analysis at
+                                ACM SIGMETRICS</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://home.iitm.ac.in/abhishek.sinha/MAMA2020Sinha.pdf">PDF</a>
+                            <a href="https://dl.acm.org/doi/abs/10.1145/3439602.3439606">Proceedings</a>
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="pub-title">Online Algorithms for Multiclass Classification Using Partial Labels
+                        </div>
+                        <div class="pub-authors"><span class="me">Rajarshi Bhattacharjee</span>, Naresh Manwani</div>
+                        <div class="pub-meta">
+                            <span class="venue">PAKDD 2020</span>
+                            <span class="venue-full">Pacific-Asia Conference on Knowledge Discovery and Data
+                                Mining</span>
+                        </div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/1912.11367.pdf">arXiv</a>
+                            <a href="https://doi.org/10.1007/978-3-030-47426-3_20">Proceedings</a>
+                        </div>
+                    </li>
+                </ol>
             </section>
         </main>
+
+        <footer>
+            <p>Rajarshi Bhattacharjee &middot; University of Michigan</p>
+        </footer>
 
     </div>
 </body>
